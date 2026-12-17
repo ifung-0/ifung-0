@@ -37,8 +37,8 @@ Downloads Himawari-8/9 weather satellite HSD data from NOAA AWS S3 and processes
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=ifung-0&show_icons=true&bg_color=0d1117&title_color=06B6D4&text_color=c9d1d9&icon_color=06B6D4&border_color=21262d&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="160" src="https://streak-stats.demolab.com/?user=ifung-0&background=0d1117&border=21262d&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=ifung-0&show_icons=true&bg_color=0d1117&title_color=06B6D4&text_color=c9d1d9&icon_color=06B6D4&border_color=21262d&count_private=true" alt="GitHub Stats" />
+<img height="150" src="https://streak-stats.demolab.com/?user=ifung-0&background=0d1117&border=21262d&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
 
 <br/>
 
